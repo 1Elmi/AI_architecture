@@ -1,0 +1,15 @@
+moderation_api/
+├── server/
+│   ├── main.py              # FastAPI app, auth, rate limit, routes
+│   ├── schemas.py           # Pydantic request/response models
+│   ├── db.py                # SQLAlchemy models, engine, key hashing
+│   ├── create_key.py        # generate a user API key
+│   ├── test_moderation.py   # pytest suite
+│   ├── requirements.txt
+│   ├── Dockerfile
+│   └── .dockerignore
+├── client/
+│   ├── client.ipynb         # integration client
+│   ├── .env.example
+│   └── requirements.txt
+├── README.md
